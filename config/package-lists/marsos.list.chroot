@@ -40,6 +40,8 @@ iputils-ping
 firmware-linux-free
 firmware-realtek
 firmware-iwlwifi
+firmware-amd-graphics
+firmware-mediatek
 
 # --- X11 + FVWM ---
 xserver-xorg
